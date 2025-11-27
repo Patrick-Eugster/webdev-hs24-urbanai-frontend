@@ -1,0 +1,103 @@
+.upload-preview {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  gap: 0.5rem;
+  width: 90vw;
+  height: 300px;
+  border: solid 1px var(--accent-color);
+}
+
+.button-in-center {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.preview-uploaded-image {
+  width: 25vw;
+  height: calc(100% - 5px);
+  border: solid 1px var(--accent-color);
+}
+
+.image-row-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 10px;
+}
+
+.ai-output {
+  width: 25vw;
+  height: calc(100% - 5px);
+  border: solid 1px var(--accent-color);
+  padding: 10px;
+  box-sizing: border-box;
+  overflow-y: scroll;
+}
+
+.delete-button {
+  padding: 10px 20px; /* Match the size of the Run AI button */
+  font-size: 1rem; /* Same font size as Run AI */
+  height: 100%;
+  border: solid 1px var(--accent-color);
+  border-radius: 5px;
+  background-color: #ff4d4d; /* Default red color */
+  color: white;
+  cursor: pointer;
+  text-align: center;
+}
+
+.delete-button:hover {
+  background-color: #ff1a1a;
+}
+
+@media (max-width: 1000px) {
+  .upload-preview {
+    display: grid;
+    height: 300px;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .preview-uploaded-image {
+    grid-row: 1;
+    width: 100%;
+    max-height: 176px;
+    grid-column: 1;
+  }
+
+  .ai-output {
+    grid-row: 1;
+    grid-column: 2;
+    overflow-y: auto;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--accent-color);
+    box-sizing: border-box;
+  }
+
+  .button-in-center {
+    grid-row: 2; /* Bottom row */
+    grid-column: 1 / -1; /* Span across both columns */
+    display: flex; /* Use flexbox for layout */
+    flex-direction: row; /* Align buttons in a row */
+    justify-content: center; /* Center buttons horizontally */
+    align-items: center; /* Center buttons vertically */
+    gap: 10px; /* Add spacing between buttons */
+    overflow: hidden; /* Hide any overflowing content */
+    width: 100%; /* Ensure it takes the full width of the grid cell */
+    height: auto; /* Allow height to adjust based on button size */
+  }
+
+  .delete-button {
+    margin-bottom: 18px;
+  }
+
+  .image-row-form {
+    flex-direction: row;
+  }
+}

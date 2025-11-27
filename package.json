@@ -1,0 +1,47 @@
+{
+  "name": "vite-react-typescript-starter",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "deploy": "npm run build && npx wrangler pages deploy dist",
+    "start": "vite preview",
+    "format": "prettier .  --write",
+    "tsc": "tsc"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.6.0",
+    "@picocss/pico": "^2.0.6",
+    "@react-google-maps/api": "^2.20.3",
+    "@stripe/react-stripe-js": "^3.0.0",
+    "@stripe/stripe-js": "^5.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.1",
+    "html2canvas": "^1.4.1",
+    "json-2-csv": "^5.5.6",
+    "jwt-decode": "^4.0.0",
+    "multer": "^1.4.5-lts.1",
+    "ol": "^10.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3",
+    "vite-express": "*"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/html2canvas": "^0.5.35",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^22.7.6",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.2",
+    "dotenv-webpack": "^8.1.0",
+    "nodemon": "^3.1.7",
+    "prettier": "^3.3.3",
+    "vite": "^5.4.9",
+    "wrangler": "^3.91.0"
+  }
+}
